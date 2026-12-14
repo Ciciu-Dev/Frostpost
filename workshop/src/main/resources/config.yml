@@ -1,0 +1,13 @@
+# Workshop (Santa's Workshop Tycoon) configuration.
+# Values are safe defaults; tweak to taste.
+
+# Resources and coins a new player starts with.
+startingCoins: 10
+startingWood: 10
+startingCandy: 10
+
+# Maximum number of concurrent toy orders per player.
+orderLimit: 3
+
+# Base coin cost to upgrade the elf level from level N to N+1 (N * this).
+upgradeCostMultiplier: 10

@@ -8,4 +8,14 @@ Each plugin is a separate Maven module. The goal is to pair a playable server me
 
 ## Plugin directory
 
-Development in progress. Verified source modules will be listed here.
+- [Santa's Workshop Tycoon](workshop/README.md)
+
+## Build and review
+
+Run `mvn clean verify` from the repository root, or `mvn -pl aurora clean verify`
+with the desired module directory. Use `mvn -Pquality clean verify` for JaCoCo
+and SpotBugs. Each module produces a JAR under `target/`. Use a separate test
+server and follow the module's manual checks before deploying.
+
+The submission checks include compilation, unit tests, coverage, static analysis
+and plugin descriptor/entry-point checks. These are not live multiplayer tests.

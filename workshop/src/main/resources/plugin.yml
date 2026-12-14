@@ -1,0 +1,15 @@
+name: Workshop
+version: 1.0.0
+main: dev.ciciu.workshop.WorkshopPlugin
+api-version: '1.20'
+description: Santa's Workshop Tycoon - toy orders, resource costs, timed production and elf upgrades
+author: Ciciu-Dev
+commands:
+  workshop:
+    description: Manage your workshop (status, orders, claim, upgrade)
+    usage: /workshop [order <wreath|ornament|gift> | claim | upgrade | help]
+    permission: workshop.use
+permissions:
+  workshop.use:
+    description: Allow using the workshop commands
+    default: true
