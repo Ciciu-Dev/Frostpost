@@ -8,6 +8,7 @@
     <module>aurora</module>
     <module>workshop</module>
     <module>nutcracker</module>
+    <module>frosthaven</module>
   </modules>
   <properties>
     <maven.compiler.release>17</maven.compiler.release>

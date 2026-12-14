@@ -1,0 +1,40 @@
+# Frosthaven — a living Christmas village.
+#
+# All values are safe defaults; tweak to taste.
+
+# Village-wide progress: points needed to light the Great Star.
+village:
+  starTarget: 100
+
+# Scheduled elf jobs. The village's elves work a rotating schedule:
+# every jobInterval ticks the next job on the list starts, and it
+# finishes after jobDuration ticks. Each finished job adds jobPoints
+# to the village. Keep jobInterval >= jobDuration so jobs do not
+# overlap.
+jobs:
+  jobInterval: 1200      # 20 seconds between job starts
+  jobDuration: 600       # 10 seconds to finish a job
+  jobPoints: 10          # village points per finished job
+
+# Daily supply requests: at server-midnight a request is rolled for the
+# day. It must be fulfilled before the next midnight or it expires.
+supply:
+  # Number of items the village asks for (always >= 1).
+  requestSize: 12
+  # Village points granted when the request is fulfilled by the deadline.
+  rewardPoints: 25
+  # Reputation granted to every player who contributed to the request.
+  reputationReward: 5
+
+# Contributions: when a player helps the village, they spend part of
+# their daily quota. The quota is refilled at server-midnight.
+contribute:
+  # Help points a player can add per day (bounded).
+  dailyQuota: 30
+  # Village points each help point grants.
+  pointsPerHelp: 1
+
+# Per-player reputation.
+reputation:
+  # Maximum reputation points a player can hold.
+  maxReputation: 100

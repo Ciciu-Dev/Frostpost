@@ -1,0 +1,19 @@
+name: Frosthaven
+version: 1.0.0
+main: dev.ciciu.frosthaven.FrosthavenPlugin
+api-version: '1.20'
+description: "A living Christmas village: scheduled elf jobs, daily supply requests, reputation, and a shared Great Star unlock."
+
+commands:
+  frosthaven:
+    description: "Check the living Christmas village in Frosthaven."
+    usage: "/frosthaven [work]"
+    aliases: [frost]
+
+permissions:
+  frosthaven.use:
+    description: "Use the Frosthaven village commands."
+    default: true
+  frosthaven.admin:
+    description: "Reset the village state (admin)."
+    default: op
