@@ -8,6 +8,7 @@ Each plugin is a separate Maven module. The goal is to pair a playable server me
 
 ## Plugin directory
 
+- [Project Aurora](aurora/README.md)
 - [Santa's Workshop Tycoon](workshop/README.md)
 - [The Clockwork Nutcracker](nutcracker/README.md)
 

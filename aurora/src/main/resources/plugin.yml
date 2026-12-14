@@ -1,0 +1,14 @@
+name: Aurora
+version: 1.0.0
+main: dev.ciciu.aurora.AuroraPlugin
+api-version: '1.20'
+description: A Christmas cinematic engine - ordered tick cues for snow, sound, title and dialogue.
+commands:
+  aurora:
+    description: Play, stop or list Aurora scenes
+    usage: /aurora <play|stop|list> [scene]
+    permission: aurora.command
+permissions:
+  aurora.command:
+    description: Allows using /aurora at all
+    default: op

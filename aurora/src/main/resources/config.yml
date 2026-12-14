@@ -1,0 +1,35 @@
+scenes:
+  lost-star:
+    - tick: 0
+      kind: TITLE
+      payload: "A star has fallen..."
+    - tick: 5
+      kind: DIALOGUE
+      payload: "I can't remember how to get back to the sky."
+    - tick: 10
+      kind: SNOW
+      payload: "0 120 0 24"
+    - tick: 15
+      kind: SOUND
+      payload: "block.note_block.harp"
+    - tick: 20
+      kind: TITLE
+      payload: "Follow the snow."
+    - tick: 25
+      kind: DIALOGUE
+      payload: "The north wind will carry me home."
+    - tick: 30
+      kind: SNOW
+      payload: "0 120 0 16"
+    - tick: 35
+      kind: SOUND
+      payload: "block.note_block.harp"
+    - tick: 40
+      kind: TITLE
+      payload: "The star is home."
+    - tick: 45
+      kind: DIALOGUE
+      payload: "Thank you for finding me."
+    - tick: 50
+      kind: SNOW
+      payload: "0 120 0 32"
