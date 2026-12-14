@@ -1,0 +1,49 @@
+# Airspace — The North Pole Airspace, a timed sleigh courier course.
+#
+# A course is an ordered list of airborne "rings". A player who opts in flies
+# through the rings in order; passing through ring i delivers gift i. Deliver
+# the last ring to finish the run and set a personal best.
+#
+# All values below are safe defaults. Tweak to taste. The ring coordinates are
+# examples — replace them with your own layout in the world.
+
+course:
+  # How close (in blocks) to a ring's center counts as passing through it.
+  # Larger = more forgiving. Default 5.0.
+  ringRadius: 5.0
+
+  # Gentle steering: the fly speed *multiplier* while on the course, as used by
+  # Player#setFlySpeed (1.0 = normal creative fly speed, 0.1 = very slow).
+  # Kept modest so the course is a gentle flight, not a speedrun. Default 1.0.
+  flySpeed: 1.0
+
+  # Walk speed *multiplier* while on the course (1.0 = normal, 0.1 = very
+  # slow). Default 1.0.
+  walkSpeed: 1.0
+
+  # Hard cap on a single run's length, in ticks (60 = 1 second). If a player
+  # does not finish within this time, the run is force-finished and their
+  # flight is restored so they cannot be stuck flying forever. Default 300.
+  maxRunTicks: 300
+
+  # The ordered rings. Each has a name and a world coordinate (x, y, z).
+  # Order matters: they must be flown in this sequence.
+  rings:
+    # Ring 1 — the takeoff ring, above the village.
+    "Ring 1":
+      name: "Ring 1"
+      x: 0.0
+      y: 120.0
+      z: 0.0
+    # Ring 2 — mid-course, a bit further out.
+    "Ring 2":
+      name: "Ring 2"
+      x: 40.0
+      y: 115.0
+      z: 30.0
+    # Ring 3 — the final delivery, over the fjord.
+    "Ring 3":
+      name: "Ring 3"
+      x: 80.0
+      y: 110.0
+      z: 60.0

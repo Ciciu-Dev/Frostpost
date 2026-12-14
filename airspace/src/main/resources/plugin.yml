@@ -1,0 +1,16 @@
+name: Airspace
+version: 1.0.0
+main: dev.ciciu.airspace.AirspacePlugin
+api-version: '1.20'
+description: "The North Pole Airspace — a timed sleigh courier course through ordered rings."
+
+commands:
+  airspace:
+    description: "Fly the North Pole Airspace sleigh courier course."
+    usage: "/airspace [start|end|preview|help]"
+    aliases: [airs]
+
+permissions:
+  airspace.use:
+    description: "Use the Airspace course commands."
+    default: true
