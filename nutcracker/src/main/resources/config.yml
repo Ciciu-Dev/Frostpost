@@ -1,0 +1,38 @@
+# The Clockwork Nutcracker — configuration
+#
+# The boss is a vanilla Zombie wearing golden gear, driven by the engine:
+# three phases (WINDUP -> UPTICK -> OVERDRIVEN) as its health drops,
+# telegraphed melee attacks, and a hard timeout.
+
+boss:
+  # Total health of the boss (in HP; 1.0 = 1 HP, 20.0 = 10 hearts).
+  maxHealth: 60.0
+
+  # Health fractions at which the phase changes (of maxHealth).
+  # The phase changes when health <= fraction * maxHealth.
+  phaseUptickThreshold: 0.6
+  phaseOverdrivenThreshold: 0.3
+
+  # Ticks the boss waits before starting its wind-up (per phase).
+  windupAttackInterval: 60
+  uptickAttackInterval: 45
+  overdrivenAttackInterval: 30
+
+  # Damage the boss deals per attack, per phase (in HP).
+  windupDamage: 4.0
+  uptickDamage: 6.0
+  overdrivenDamage: 8.0
+
+  # Telegraph: ticks of wind-up warning before the attack lands.
+  telegraphTicks: 10
+
+  # How close a fighter must be for the boss to hit them.
+  attackRange: 4.0
+
+encounter:
+  # Maximum number of ticks (60 = 1 second) before the encounter auto-ends.
+  maxTick: 1800
+
+  # Fighter count rules.
+  minFighters: 1
+  maxFighters: 16

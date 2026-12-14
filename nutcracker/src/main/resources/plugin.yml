@@ -1,0 +1,22 @@
+name: Nutcracker
+version: 1.0.0
+main: dev.ciciu.nutcracker.NutcrackerPlugin
+api-version: '1.20'
+description: "The Clockwork Nutcracker — a cooperative Christmas boss encounter."
+
+commands:
+  nutcracker:
+    description: "Manage the Clockwork Nutcracker encounter."
+    usage: "/nutcracker <start|abort|status>"
+    aliases: [nut]
+
+permissions:
+  nutcracker.start:
+    description: "Start a Clockwork Nutcracker encounter."
+    default: op
+  nutcracker.abort:
+    description: "Abort a running Clockwork Nutcracker encounter."
+    default: op
+  nutcracker.status:
+    description: "Check the status of the Clockwork Nutcracker encounter."
+    default: op
